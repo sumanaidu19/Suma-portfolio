@@ -238,7 +238,6 @@
             </p>
             <div className="flex flex-wrap gap-2 mt-auto">
               <span className="px-4 py-2 rounded-full bg-gray-100 dark:bg-white/5 text-sm font-medium text-gray-700 dark:text-gray-300 border border-gray-200 dark:border-white/10 transition-colors">Frontend Engineering</span>
-              <span className="px-4 py-2 rounded-full bg-gray-100 dark:bg-white/5 text-sm font-medium text-gray-700 dark:text-gray-300 border border-gray-200 dark:border-white/10 transition-colors">Full-Stack Development</span>
             </div>
           </motion.div>
         </div>
@@ -247,8 +246,8 @@
 
     const Skills = () => {
       const skills = [
-        { category: "Frontend", items: ["HTML5", "CSS3", "JavaScript (ES6+)", "React.js", "Tailwind CSS", "Framer Motion"] },
-        { category: "Backend", items: ["Node.js", "Express.js", "RESTful APIs"] },
+        { category: "Programming Languages", items: ["Java", "JavaScript"] },
+        { category: "Frontend", items: ["HTML5", "CSS3", "React.js", "Tailwind CSS", "Framer Motion"] },
         { category: "Database & Tools", items: ["MongoDB", "SQL", "Git/GitHub", "Vite"] },
       ];
 
@@ -282,6 +281,14 @@
 
     const Projects = () => {
       const projects = [
+        {
+          title: "Career Guidance",
+          desc: "A comprehensive platform offering tailored career advice, resources, and pathways to help users navigate their professional journeys effectively.",
+          tech: ["HTML/CSS", "JavaScript"],
+          color: "from-orange-500/10 to-amber-500/10 dark:from-orange-500/20 dark:to-amber-500/20",
+          live: "https://sumanaidu19.github.io/Career_guidance/",
+          github: "https://github.com/sumanaidu19/Career_guidance"
+        },
         {
           title: "Doctor Appointment System",
           desc: "A comprehensive full-stack booking system allowing users to search for specialized doctors and schedule appointments securely.",
